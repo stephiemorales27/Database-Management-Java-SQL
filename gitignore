@@ -1,0 +1,30 @@
+# Build output (Maven)
+target/
+classes/
+test-classes/
+out/
+maven-status/
+surefire-reports/
+*.class
+*.jar
+*.war
+
+# IDE and editor settings
+.idea/
+*.iml
+.vscode/
+.metals/
+.bloop/
+.github/modernize/
+
+# VS Code SQL sessions (often empty or hold saved connections)
+*.session.sql
+
+# Local configuration and secrets
+.env
+config.properties
+*.local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
